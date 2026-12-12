@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vishal Mathur – Data & AI Automation Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0f1115;--panel:#171a21;--line:#262b36;--text:#e8eaf0;--muted:#9aa3b5;--accent:#ff5a5f;--accent2:#22c3a6}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--accent2);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{padding:72px 0 48px;border-bottom:1px solid var(--line)}
+  .tag{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--accent2);letter-spacing:.5px}
+  h1{font-size:clamp(34px,5vw,52px);line-height:1.1;margin:12px 0 16px;font-weight:700}
+  h1 span{color:var(--accent)}
+  .lead{font-size:18px;color:var(--muted);max-width:720px}
+  .links{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{border:1px solid var(--line);padding:9px 16px;border-radius:8px;font-size:14px;color:var(--text);background:var(--panel)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:40px 0 0}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .stat b{display:block;font-size:26px;color:var(--text)}
+  .stat small{color:var(--muted);font-size:13px}
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:26px;margin-bottom:8px}
+  .sub{color:var(--muted);margin-bottom:28px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+  .card h3{font-size:18px}
+  .card .prob{color:var(--muted);font-size:14px}
+  .card ul{padding-left:18px;font-size:14px}
+  .card li{margin:4px 0}
+  .impact{font-size:14px;border-left:3px solid var(--accent);padding-left:10px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+  .chip{font-family:"JetBrains Mono",monospace;font-size:11.5px;background:#1f2430;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
+  .flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:14px}
+  .arrow{color:var(--accent)}
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .skills div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .skills h4{font-size:14px;color:var(--accent2);margin-bottom:8px;font-family:"JetBrains Mono",monospace}
+  .skills p{font-size:14px;color:var(--muted)}
+  .timeline .row{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+  .timeline .row:first-child{border-top:none}
+  .timeline .when{color:var(--muted);font-size:14px}
+  .timeline b{display:block}
+  .timeline span{color:var(--muted);font-size:14px}
+  footer{padding:40px 0;color:var(--muted);font-size:14px}
+  .note{font-size:13px;color:var(--muted);margin-top:16px}
+  @media(max-width:600px){.timeline .row{grid-template-columns:1fr;gap:4px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="tag">// DATA · AUTOMATION · AI AGENTS</div>
+    <h1>Vishal Mathur<br><span>I turn manual operations into one-click systems.</span></h1>
+    <p class="lead">Data and operations analyst with 4+ years in MIS, analytics and automation. I scope business problems, extract data with SQL, and ship Python, LLM-assisted and agentic tools that non-technical teams use every day.</p>
+    <div class="links">
+      <a class="btn primary" href="https://www.linkedin.com/in/vishaalmathur">LinkedIn</a>
+      <a class="btn" href="https://ds-vishaalmathur.github.io/Airtel_Data_Consumption-2.O/">Live demo: Data Consumption Portal</a>
+      <a class="btn" href="#projects">Projects</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>Lakhs of rows</b><small>matched in seconds instead of hours of Excel</small></div>
+      <div class="stat"><b>8+ agents</b><small>automating government & telecom portal workflows</small></div>
+      <div class="stat"><b>50+ dealerships</b><small>served by a self-service data portal</small></div>
+      <div class="stat"><b>4+ years</b><small>MIS, analytics & operations (Sony, Lenskart, Taisys)</small></div>
+    </div>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Selected projects</h2>
+    <p class="sub">Each one started as a manual process I owned, and ended as a tool the team runs without me.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Agentic Portal Automation Suite</h3>
+        <p class="prob">Problem: daily data entry and bulk uploads across Vahan, NIC VLTS (5 states), BSNL and Airtel IoT portals.</p>
+        <ul>
+          <li>Agents chain tools: read Excel/email → query MySQL → complete portal flow → verify job status → email report</li>
+          <li>Unmatched or failed records are separated and logged for follow-up</li>
+          <li>Runs unattended; only OTP steps need a person</li>
+        </ul>
+        <p class="impact">Repetitive portal work reduced to a single click.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Playwright</span><span class="chip">MySQL</span><span class="chip">Orchestration</span></div>
+      </div>
+      <div class="card">
+        <h3>Data Consumption Portal</h3>
+        <p class="prob">Problem: matching eSIM data usage against ICCID lists in Excel every day.</p>
+        <ul>
+          <li>ICCID-level lookup across lakhs of usage records</li>
+          <li>Automatic 15,000-row upload batches</li>
+          <li>Threshold-based high-usage reports for management</li>
+        </ul>
+        <p class="impact">Hours of manual analysis replaced by seconds; documented SOP and handover deck.</p>
+        <div class="chips"><span class="chip">JavaScript</span><span class="chip">GitHub Pages</span><span class="chip">SQL</span></div>
+      </div>
+      <div class="card">
+        <h3>Tagging Desk – Dealer Data Portal</h3>
+        <p class="prob">Problem: incomplete, inconsistent tagging requests arriving by email.</p>
+        <ul>
+          <li>Secure login per contact with per-dealer data isolation</li>
+          <li>Validated 21-field form and all-India RTO directory (1,100+ codes)</li>
+          <li>Excel import/export and automatic confirmation emails</li>
+        </ul>
+        <p class="impact">Clean data at the point of entry: one source of truth for every request.</p>
+        <div class="chips"><span class="chip">Supabase</span><span class="chip">Edge Functions</span><span class="chip">MS Graph</span></div>
+      </div>
+      <div class="card">
+        <h3>DataDesk – One-Click Analysis</h3>
+        <p class="prob">Problem: repeated merge, clean and summarise work on MIS files.</p>
+        <ul>
+          <li>Merges multi-format and ZIP files, keeps the input format</li>
+          <li>Cleaning and de-duplication</li>
+          <li>Plain-language insights, forecasting and revenue planning</li>
+        </ul>
+        <p class="impact">Raw files to stakeholder-ready insight in one step.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Rapid prototyping</span></div>
+      </div>
+      <div class="card">
+        <h3>Email-to-Data Pipelines</h3>
+        <p class="prob">Problem: requests and attachments buried in shared mailboxes.</p>
+        <ul>
+          <li>Reads dealer requests from Outlook every 30 minutes</li>
+          <li>Extracts attachment data into structured Excel</li>
+          <li>Creates tickets and triggers downstream agents</li>
+        </ul>
+        <p class="impact">Unstructured inbox → structured, trackable data.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Outlook</span><span class="chip">Flask</span></div>
+      </div>
+      <div class="card">
+        <h3>RAG Knowledge Assistant <span style="color:var(--accent2);font-size:13px">(in progress)</span></h3>
+        <p class="prob">Goal: answer operations questions (KYC, SIM lifecycle, AIS-140, RTO process) from company documents.</p>
+        <ul>
+          <li>Ingestion pipeline and chunking</li>
+          <li>Vector search and retrieval tuning</li>
+          <li>Grounded generation, evaluation and debugging</li>
+        </ul>
+        <p class="impact">Building toward production-style retrieval and evaluation.</p>
+        <div class="chips"><span class="chip">LLM</span><span class="chip">RAG</span><span class="chip">Vector DB</span><span class="chip">Evaluation</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How I run a project</h2>
+    <p class="sub">The same loop every time, from a business problem to a tool someone else owns.</p>
+    <div class="flow">
+      <div class="step">Scope with stakeholders</div><span class="arrow">→</span>
+      <div class="step">Extract with SQL</div><span class="arrow">→</span>
+      <div class="step">Analyse & define metrics</div><span class="arrow">→</span>
+      <div class="step">Prototype fast (AI-assisted)</div><span class="arrow">→</span>
+      <div class="step">Automate & orchestrate</div><span class="arrow">→</span>
+      <div class="step">Document SOP & hand over</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="sub">What I use day to day, and what I'm building toward.</p>
+    <div class="skills">
+      <div><h4>DATA & ANALYTICS</h4><p>SQL (MySQL, PostgreSQL), Python, Pandas, Advanced Excel, data cleaning & validation, MIS reporting, metric documentation</p></div>
+      <div><h4>BI & VISUALIZATION</h4><p>Power BI (DAX), Tableau, Excel dashboards, JavaScript/HTML front-end prototypes</p></div>
+      <div><h4>AI & AUTOMATION</h4><p>LLM-assisted development, prompt engineering, agentic workflows, tool chaining, Playwright, RAG (in progress)</p></div>
+      <div><h4>ENGINEERING</h4><p>Flask, REST APIs, Supabase, Microsoft Graph API, GitHub</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap timeline">
+    <h2>Experience</h2>
+    <p class="sub">&nbsp;</p>
+    <div class="row"><div class="when">Jun 2026 – Present</div><div><b>Senior Operations Analyst · Taisys India (iConnect)</b><span>Data, automation and agentic pipelines for IoT SIM and vehicle-tracking operations.</span></div></div>
+    <div class="row"><div class="when">Aug 2023 – May 2026</div><div><b>Executive Analyst · Lenskart</b><span>MIS and CSAT reporting, rosters and performance tracking.</span></div></div>
+    <div class="row"><div class="when">Jun 2022 – Aug 2023</div><div><b>Technical Support Engineer / MIS Executive · Sony India</b><span>Issue tracking, MIS reports and device failure trend analysis.</span></div></div>
+    <div class="row"><div class="when">Education</div><div><b>B.Tech, Computer Science & Engineering · MDU Rohtak (2023–2026)</b><span>Diploma in IT · Ambedkar DSEU (2019–2022)</span></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Vishal Mathur · New Delhi, India · <a href="https://www.linkedin.com/in/vishaalmathur">linkedin.com/in/vishaalmathur</a>
+    <p class="note">Project details are shown with business data removed; demos use sample data.</p>
+  </div>
+</footer>
+</body>
+</html>
